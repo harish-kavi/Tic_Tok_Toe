@@ -1,5 +1,5 @@
-from human_statergy import PlayerStatery
-from symbol import Symbol
+from player_strategies.concerte_strategies.human_statergy import PlayerStatery
+from common_enum.symbol import Symbol
 
 class Player:
 

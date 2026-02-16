@@ -1,6 +1,6 @@
-from player_statergy import PlayerStatery
-from board import Board
-from position import  Position
+from player_strategies.player_statergy import PlayerStatery
+from utility.board import Board
+from utility.position import  Position
 
 
 
@@ -20,7 +20,7 @@ class HumanStatergy(PlayerStatery):
                     return position
                 print("invalid input")
             except ValueError:
-                print("expeted coma seperater values")
+                print("expeted comma seperater values")
 
 if __name__=="__main__":
     board_1=Board(3,3)

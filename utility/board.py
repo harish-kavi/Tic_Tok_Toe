@@ -1,5 +1,5 @@
-from symbol import Symbol
-from position import Position
+from common_enum.symbol import Symbol
+from utility.position import Position
 class Board:
     def __init__(self,row:int,col:int):
         self.row=row
@@ -65,6 +65,10 @@ class Board:
                     string+=" X "
                 elif symb==Symbol.O:
                     string+=" O "
+                elif symb==Symbol.A:
+                    string+=" A "
+                elif symb==Symbol.B:
+                    string+=" B "
 
             print(f'{string}\n')
 

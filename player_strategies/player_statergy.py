@@ -1,6 +1,6 @@
 from abc import ABC,abstractmethod
-from board import Board
-from position import Position
+from utility.board import Board
+from utility.position import Position
 
 @abstractmethod
 class PlayerStatery(ABC):
